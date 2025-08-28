@@ -1,0 +1,15 @@
+
+o
+java:S1104"TMake txtline1 a static final constant or non-public and provide accessors if needed.(”°›Íıÿÿÿÿ
+j
+java:S1104"TMake txtLine2 a static final constant or non-public and provide accessors if needed.(¢©ä
+j
+java:S1104"TMake txtLine3 a static final constant or non-public and provide accessors if needed.(ŒÙÈ°
+I
+java:S1444".Make this "public static txtline1" field final(”°›Íıÿÿÿÿ
+D
+java:S1444".Make this "public static txtLine2" field final(¢©ä
+D
+java:S1444".Make this "public static txtLine3" field final(ŒÙÈ°
+O
+java:S1118":Add a private constructor to hide the implicit public one.(ı6

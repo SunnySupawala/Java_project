@@ -1,0 +1,8 @@
+
+Z
+java:S1854"?Remove this useless assignment to local variable "strFunction".(úÛ°×øÿÿÿÿ
+K
+java:S1481"0Remove this unused "strFunction" local variable.(úÛ°×øÿÿÿÿ
+N	java:S106"9Replace this use of System.out or System.err by a logger.(Û•õ¡
+S	java:S106"9Replace this use of System.out or System.err by a logger.(‡¼Ì±ùÿÿÿÿ
+S	java:S106"9Replace this use of System.out or System.err by a logger.(ÞžÒ—üÿÿÿÿ

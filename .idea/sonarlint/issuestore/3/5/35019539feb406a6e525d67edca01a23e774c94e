@@ -1,0 +1,11 @@
+
+S	java:S106"9Replace this use of System.out or System.err by a logger.(®ıáëûÿÿÿÿ
+[
+java:S1128"@Remove this unused import 'org.apache.commons.lang.StringUtils'.(Ö¥¬øÿÿÿÿ
+G
+java:S1128"1Remove this unused import 'java.math.BigInteger'.(»Çâ€
+K
+java:S1128"5Remove this unused import 'java.text.ParseException'.(ñ®ï•
+O
+java:S1128
+"9Remove this unused import 'java.util.function.Predicate'.(ïÍ–¶

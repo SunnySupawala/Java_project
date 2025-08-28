@@ -1,0 +1,11 @@
+
+i
+java:S2095"LUse try-with-resources or close this "BufferedWriter" in a "finally" clause.(Žð­Ï8üýˆóÏ2
+]	java:S125"<This block of commented-out lines of code should be removed.(¸·Ž‰þÿÿÿÿ8Ä¾óÏ2
+I
+java:S1481",Remove this unused "counter" local variable.(ŒÂëó8ƒþˆóÏ2
+c	java:S899"BDo something with the "boolean" value returned by "createNewFile".(‚Éòíùÿÿÿÿ8ˆþˆóÏ2
+j
+java:S5361"HReplace this call to "replaceAll()" by a call to the "replace()" method.(Ðà‡†ýÿÿÿÿ8Þ–óÏ2
+X	java:S125"<This block of commented-out lines of code should be removed.(„É‰8‘—ÃóÏ2
+Z	java:S106"9Replace this use of System.out or System.err by a logger.(ì‰ÔÍþÿÿÿÿ8þˆóÏ2

@@ -1,0 +1,45 @@
+
+P	java:S125"<This block of commented-out lines of code should be removed.(Äğ›w
+P	java:S125"<This block of commented-out lines of code should be removed.(¦ˆW
+Q	java:S125"<This block of commented-out lines of code should be removed.(±½°ò
+h	java:S100."NRename this method name to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(ù¨¸üÿÿÿÿ
+M	java:S106["9Replace this use of System.out or System.err by a logger.(šá
+N	java:S106a"9Replace this use of System.out or System.err by a logger.(‘×Ò¢
+T	java:S106Ÿ"9Replace this use of System.out or System.err by a logger.(®ıáëûÿÿÿÿ
+T	java:S106Ä"9Replace this use of System.out or System.err by a logger.(¬¶°ãúÿÿÿÿ
+T	java:S106Å"9Replace this use of System.out or System.err by a logger.(ª¶ŒØùÿÿÿÿ
+T	java:S106İ"9Replace this use of System.out or System.err by a logger.(û£üùÿÿÿÿ
+T	java:S106„"9Replace this use of System.out or System.err by a logger.(Å´§¡ıÿÿÿÿ
+T	java:S106™"9Replace this use of System.out or System.err by a logger.(æ™Ä†üÿÿÿÿ
+8
+java:S1116™"Remove this empty statement.(æ™Ä†üÿÿÿÿ
+O	java:S106à"9Replace this use of System.out or System.err by a logger.(‹µı»
+T	java:S106ã"9Replace this use of System.out or System.err by a logger.(ü¹€ûÿÿÿÿ
+T	java:S106‚"9Replace this use of System.out or System.err by a logger.(å×ñûÿÿÿÿ
+T	java:S106„"9Replace this use of System.out or System.err by a logger.(ªÓ¼áşÿÿÿÿ
+W
+java:S1128"<Remove this unused import 'com.java8.basic.RemoveDublicate'.(á£ß¼şÿÿÿÿ
+Z
+java:S1144%"DRemove this unused private "removeDublicateNumberFromArrayA" method.(©Í¾«
+a
+java:S1144."FRemove this unused private "removeDublicateNumberFromArrayA_1" method.(ù¨¸üÿÿÿÿ
+D
+java:S1144E".Remove this unused private "maxProfit" method.(¦†´ë
+L
+java:S1144Z"6Remove this unused private "rotateArrayKtimes" method.(Œú°ö
+L
+java:S1144z"6Remove this unused private "containsDuplicate" method.(òñ½É
+Q
+java:S1144‰"5Remove this unused private "isDuplicateJava8" method.(‚áÿÚùÿÿÿÿ
+M
+java:S1144š"1Remove this unused private "singleNumber" method.(‰üÿÿÿÿ
+M
+java:S1144¤"6Remove this unused private "singleNumberJava8" method.(Òû…
+S
+java:S1144·"<Remove this unused private "intersectionOfTwoArrays" method.(ê¾îÊ
+H
+java:S1144Û",Remove this unused private "plusOne" method.(…¬Ã×şÿÿÿÿ
+D
+java:S1144÷".Remove this unused private "moveZeros" method.(‹€ä
+D
+java:S1144¹"-Remove this unused private "isSoduko" method.(çÙŒì

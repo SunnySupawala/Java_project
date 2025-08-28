@@ -1,0 +1,67 @@
+
+›
+java:S1192»"xDefine a constant instead of duplicating this literal "\t\t\t\t\t\t\t\t<paymentAmount>2000.00</paymentAmount>
+" 7 times.(×áşúÿÿÿÿ8êÀòÏ2
+ˆ
+java:S1192Â"jDefine a constant instead of duplicating this literal "\t\t\t\t\t\t\t\t<rowNumber>0</rowNumber>
+" 7 times.(„öø8ŸêÀòÏ2
+¹
+java:S1192Z"–Define a constant instead of duplicating this literal "\t\t\t\t\t\t\t\t<regularInterestAmountOverdue>100.00</regularInterestAmountOverdue>
+" 10 times.(äíÿÿÿÿÿ8 êÀòÏ2
+€
+java:S1192]"cDefine a constant instead of duplicating this literal "\t\t\t\t\t\t\t</schedulePayment>
+" 10 times.(‰œ­¤8 êÀòÏ2
+“
+java:S1192Ä"pDefine a constant instead of duplicating this literal "\t\t\t\t\t\t\t\t<standardView>1</standardView>
+" 7 times.(»É‘†øÿÿÿÿ8¡êÀòÏ2
+‹
+java:S1192^"oDefine a constant instead of duplicating this literal "\t\t\t\t\t\t\t\t\t\t\t\t\t\t<schedulePayment>
+" 9 times.(„Ø‘8¡êÀòÏ2
+Œ
+java:S1192Å"nDefine a constant instead of duplicating this literal "\t\t\t\t\t\t\t\t<cbVisibleYN>Y</cbVisibleYN>
+" 7 times.(Šš×ò8¬êÀòÏ2
+®
+java:S1192¿"Define a constant instead of duplicating this literal "\t\t\t\t\t\t\t\t<paymentRegistrationDate>2011-03-30</paymentRegistrationDate>
+" 7 times.(°Ñ˜8¬êÀòÏ2
+Š
+java:S1192¾"gDefine a constant instead of duplicating this literal "\t\t\t\t\t\t\t\t<cause>TB_P_P</cause>
+" 7 times.(ãˆúöøÿÿÿÿ8­êÀòÏ2
+’
+java:S1192½"tDefine a constant instead of duplicating this literal "\t\t\t\t\t\t\t\t<documentNumber>0</documentNumber>
+" 7 times.(Ì–«õ8­êÀòÏ2
+¨
+java:S1192U"ŠDefine a constant instead of duplicating this literal "\t\t\t\t\t\t\t\t<dateScheduledPayment>2011-04-29</dateScheduledPayment>
+" 10 times.(«¤µâ8­êÀòÏ2
+
+java:S1192V"qDefine a constant instead of duplicating this literal "\t\t\t\t\t\t\t\t<totAmount>2000.00</totAmount>
+" 10 times.(¥¿½›8­êÀòÏ2
+š
+java:S1192À"}Define a constant instead of duplicating this literal "\t\t\t\t\t\t\t\t<paymentDueDate>2011-04-29</paymentDueDate>
+" 7 times.(ŠØ=8®êÀòÏ2
+‘
+java:S1192["tDefine a constant instead of duplicating this literal "\t\t\t\t\t\t\t\t<nrDaysPastDue>80</nrDaysPastDue>
+" 10 times.(øÓ§Ò8®êÀòÏ2
+
+java:S1192Ç"pDefine a constant instead of duplicating this literal "\t\t\t\t\t\t\t\t\t\t\t\t\t\t<repaymentHistory>
+" 6 times.(íÇÈ“8®êÀòÏ2
+†
+java:S1192Æ"cDefine a constant instead of duplicating this literal "\t\t\t\t\t\t\t</repaymentHistory>
+" 7 times.(À´şÚüÿÿÿÿ8®êÀòÏ2
+¡
+java:S1192X"Define a constant instead of duplicating this literal "\t\t\t\t\t\t\t\t<totAmountOverdue>2000.00</totAmountOverdue>
+" 10 times.(ƒ¾Ïëùÿÿÿÿ8¯êÀòÏ2
+«
+java:S1192Á"‡Define a constant instead of duplicating this literal "\t\t\t\t\t\t\t\t<externalId>SS_12_02_2025_A{counter}-1-0</externalId>
+" 7 times.(¢î¼ÿÿÿÿÿ8¯êÀòÏ2
+Ÿ
+java:S1192W"}Define a constant instead of duplicating this literal "\t\t\t\t\t\t\t\t<principalAmount>1800.00</principalAmount>
+" 10 times.(©…—ˆøÿÿÿÿ8¯êÀòÏ2
+©
+java:S1192Y"‹Define a constant instead of duplicating this literal "\t\t\t\t\t\t\t\t<principalAmountOverdue>1800.00</principalAmountOverdue>
+" 17 times.(éÛö8¯êÀòÏ2
+l
+java:S1104"OMake xml a static final constant or non-public and provide accessors if needed.(ë®¤Ñ8ï£ÅòÏ2
+F
+java:S1444")Make this "public static xml" field final(ë®¤Ñ8ğ£ÅòÏ2
+\
+java:S1118":Add a private constructor to hide the implicit public one.(ÀÖ€¤ùÿÿÿÿ8ú‰ÄòÏ2

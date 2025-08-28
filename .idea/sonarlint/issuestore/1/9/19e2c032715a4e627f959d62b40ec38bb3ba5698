@@ -1,0 +1,34 @@
+
+^
+java:S2259˜"BA "NullPointerException" could be thrown; "root" is nullable here.(Şùûûÿÿÿÿ
+U
+java:S1118":Add a private constructor to hide the implicit public one.(ÚŞƒŒûÿÿÿÿ
+@
+java:S1197"*Move the array designators [] to the type.(ÖƒæÕ
+S	java:S106)"9Replace this use of System.out or System.err by a logger.(‹¯šùÿÿÿÿ
+S	java:S106:"9Replace this use of System.out or System.err by a logger.(‹¯šùÿÿÿÿ
+N	java:S106J"9Replace this use of System.out or System.err by a logger.(•¾°ñ
+h
+java:S3776U"RRefactor this method to reduce its Cognitive Complexity from 16 to the 15 allowed.(åºŒ»
+S	java:S106`"9Replace this use of System.out or System.err by a logger.(ªÓ¼áşÿÿÿÿ
+S	java:S106g"9Replace this use of System.out or System.err by a logger.(‚×¾¨üÿÿÿÿ
+A
+java:S1197•"*Move the array designators [] to the type.(…¹Öœ
+F
+java:S2440–"*Remove this instantiation of "BinaryTree".(Š±Ÿ„ûÿÿÿÿ
+Q
+java:S2209—"5Change this instance-reference to a static reference.(„éûÿÿÿÿ
+T	java:S106˜"9Replace this use of System.out or System.err by a logger.(Şùûûÿÿÿÿ
+Q
+java:S2209š"5Change this instance-reference to a static reference.(ë«†ùÿÿÿÿ
+R	java:S125™"<This block of commented-out lines of code should be removed.(›”¤°
+L
+java:S2209›"5Change this instance-reference to a static reference.(¾½îÖ
+Q
+java:S2209œ"5Change this instance-reference to a static reference.(Õå×ÿÿÿÿÿ
+T	java:S106"9Replace this use of System.out or System.err by a logger.(°şî™ÿÿÿÿÿ
+Q
+java:S2209"5Change this instance-reference to a static reference.(°şî™ÿÿÿÿÿ
+O	java:S106"9Replace this use of System.out or System.err by a logger.(şé
+L
+java:S2209"5Change this instance-reference to a static reference.(şé

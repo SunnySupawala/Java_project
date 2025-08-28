@@ -1,0 +1,10 @@
+
+S	java:S106"9Replace this use of System.out or System.err by a logger.(Ø«Ò¤ùÿÿÿÿ
+S	java:S106"9Replace this use of System.out or System.err by a logger.(ş®·úüÿÿÿÿ
+M	java:S106"9Replace this use of System.out or System.err by a logger.(ŠÄë
+>
+java:S1172"(Remove this unused method parameter "o".(›ç–û
+S	java:S106"9Replace this use of System.out or System.err by a logger.(Œœü¤ùÿÿÿÿ
+>
+java:S1172"(Remove this unused method parameter "s".(ĞÍü
+N	java:S106"9Replace this use of System.out or System.err by a logger.(å¨‘í

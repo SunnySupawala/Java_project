@@ -1,0 +1,15 @@
+
+J
+java:S2201"/The return value of "toCharArray" must be used.(ê¿•Òùÿÿÿÿ
+N	java:S106"9Replace this use of System.out or System.err by a logger.(ŒÇıŞ
+A
+java:S1602",Remove useless curly braces around statement(¯¦Š
+S	java:S106"9Replace this use of System.out or System.err by a logger.(«Í¹éûÿÿÿÿ
+S	java:S106"9Replace this use of System.out or System.err by a logger.(öŸÒ¯øÿÿÿÿ
+N	java:S106"9Replace this use of System.out or System.err by a logger.(ç³ì
+N	java:S106"9Replace this use of System.out or System.err by a logger.(µµÏö
+A
+java:S1602!",Remove useless curly braces around statement(¯¦Š
+S	java:S106""9Replace this use of System.out or System.err by a logger.(«Í¹éûÿÿÿÿ
+I
+java:S1128".Remove this unused import 'java.util.HashMap'.(™˜”€ùÿÿÿÿ

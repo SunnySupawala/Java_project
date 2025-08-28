@@ -1,0 +1,11 @@
+
+k	java:S117
+"QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(ÔÔ”«üÿÿÿÿ
+i	java:S116"ORename this field "TYPE" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.( ®¸ëùÿÿÿÿ
+N	java:S106"9Replace this use of System.out or System.err by a logger.(Æ¶
+N	java:S106"9Replace this use of System.out or System.err by a logger.(ìŠ¡Ì
+N	java:S106"9Replace this use of System.out or System.err by a logger.(»ÊÙÒ
+N	java:S106"9Replace this use of System.out or System.err by a logger.(ö¥ÿñ
+N	java:S106"9Replace this use of System.out or System.err by a logger.(¨¹®œ
+S	java:S106"9Replace this use of System.out or System.err by a logger.(’‡Îÿùÿÿÿÿ
+S	java:S106"9Replace this use of System.out or System.err by a logger.(ŞÒ—üÿÿÿÿ

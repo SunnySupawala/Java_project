@@ -1,0 +1,9 @@
+
+P
+java:S1854":Remove this useless assignment to local variable "valueY".(•Û·´
+_
+java:S1612"DReplace this lambda with method reference 'StringUtils::isNotEmpty'.(Úö³Žûÿÿÿÿ
+A
+java:S1481"+Remove this unused "valueY" local variable.(•Û·´
+S	java:S106"9Replace this use of System.out or System.err by a logger.(žîÅ†ùÿÿÿÿ
+S	java:S106"9Replace this use of System.out or System.err by a logger.(ê†¹çÿÿÿÿÿ

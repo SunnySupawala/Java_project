@@ -1,0 +1,14 @@
+
+E
+java:S3740	"/Provide the parametrized type for this generic.(Í‡Ç“
+E
+java:S3740	"/Provide the parametrized type for this generic.(Í‡Ç“
+g	java:S101"MRename this class name to match the regular expression '^[A-Z][a-zA-Z0-9]*$'.(“€¹ýÿÿÿÿ
+T
+java:S1854	">Remove this useless assignment to local variable "listLinked".(Í‡Ç“
+X
+java:S1854"=Remove this useless assignment to local variable "linkArray".(ùþ®Àÿÿÿÿÿ
+I
+java:S1481".Remove this unused "linkArray" local variable.(ùþ®Àÿÿÿÿÿ
+E
+java:S1481	"/Remove this unused "listLinked" local variable.(Í‡Ç“

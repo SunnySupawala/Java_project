@@ -1,0 +1,16 @@
+
+W
+java:S4973"<Strings and Boxed types should be compared using "equals()".(Ú·ºÿùÿÿÿÿ
+W
+java:S4973"<Strings and Boxed types should be compared using "equals()".(¼Ú–áûÿÿÿÿ
+U
+java:S1854":Remove this useless assignment to local variable "length".(’‡¬ùÿÿÿÿ
+F
+java:S1481"+Remove this unused "length" local variable.(’‡¬ùÿÿÿÿ
+d
+java:S2175"IA "Map<Character, Integer>" cannot contain a "int" in a "Character" type.(Ä‚Ò§øÿÿÿÿ
+N	java:S106"9Replace this use of System.out or System.err by a logger.(ãÜı
+S	java:S106"9Replace this use of System.out or System.err by a logger.(Ú·ºÿùÿÿÿÿ
+S	java:S106"9Replace this use of System.out or System.err by a logger.(¼Ú–áûÿÿÿÿ
+C
+java:S1128".Remove this unused import 'java.util.HashSet'.(Ê‚êX
