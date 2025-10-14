@@ -389,5 +389,8 @@ public class LeetCodeArraysEasy1 {
         }
     }
 
+    public record Employee(int i, String name){
+
+    }
 
 }

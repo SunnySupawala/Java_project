@@ -22,12 +22,7 @@ public class CountOfLetter {
 
         System.out.println("Result with sequence");
 
-        frequencyMap = input.chars().mapToObj(c -> {
-            System.out.println("Test c ==> " + c);
-            System.out.println("Test ==> " + (char) c);
-            return (char) c;
-        }
-                )
+        frequencyMap = input.chars().mapToObj( c -> (char)c)
                 .collect(Collectors.groupingBy(Function.identity(), LinkedHashMap::new, Collectors.counting()));
 
         frequencyMap.forEach((s,b) -> {

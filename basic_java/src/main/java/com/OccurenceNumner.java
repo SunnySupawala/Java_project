@@ -1,7 +1,9 @@
 package com;
 
+import java.util.Arrays;
 import java.util.HashMap;
 import java.util.Map;
+import java.util.stream.Collectors;
 
 public class OccurenceNumner {
     public static void main(String[] args) {
@@ -11,6 +13,9 @@ public class OccurenceNumner {
         for (Map.Entry<Integer, Integer> mapOfResult : mapOfCount.entrySet()){
             System.out.println(mapOfResult.getKey() + "\t\t" + mapOfResult.getValue());
         }
+
+        Map<Integer, Long> arr = Arrays.stream(arrayInt).boxed().collect(Collectors.groupingBy(num -> num, Collectors.counting()));
+        System.out.println(arr);
     }
 
     private static Map<Integer, Integer> buildMapCountNumberOccurence(int[] arrayInt) {

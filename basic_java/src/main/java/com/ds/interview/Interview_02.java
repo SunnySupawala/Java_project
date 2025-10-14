@@ -15,5 +15,7 @@ public class Interview_02 {
         Map<Integer, List<String>> mapOfresult = lstStr.stream().collect(Collectors.groupingBy(String::length,
                 Collectors.mapping( String::toLowerCase,  Collectors.toList())));
         System.out.println(mapOfresult);
+
+        lstStr.stream().collect(Collectors.groupingBy(String::length, Collectors.mapping(String::toLowerCase, Collectors.toList())));
     }
 }

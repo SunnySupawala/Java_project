@@ -1,9 +1,6 @@
 package com.java8.basic;
 
-import java.util.Arrays;
-import java.util.HashMap;
-import java.util.List;
-import java.util.Map;
+import java.util.*;
 import java.util.stream.Collectors;
 
 public class Demo {
@@ -20,7 +17,12 @@ public class Demo {
                 .sorted((a,b) -> b.getValue().compareTo(a.getValue())) // descending
                 .collect(Collectors.toList());
 
+        List<Map.Entry<Integer, Integer>> sortedEntriesC = mapOfInt.entrySet().stream()
+                .sorted(Map.Entry.comparingByValue(Comparator.reverseOrder())) // descending
+                .collect(Collectors.toList());
+
         System.out.println(sortedEntries);
+        System.out.println(sortedEntriesC);
 
 
 
